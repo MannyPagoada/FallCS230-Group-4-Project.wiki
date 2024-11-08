@@ -1,3 +1,6 @@
+
+
+Item 1 - CORE Principles: 
 1- Fair and consistent treatment of all stakeholder data: 
 
 Ensuring AI training models are trained on different skin tones, racial backgrounds, and age brackets, using various testing conditions and weather patterns. We also need to train on the way different people dress (headwear), be able to understand(speak) different languages (accents) and gait behavior. 
