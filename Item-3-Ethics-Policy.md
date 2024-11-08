@@ -30,3 +30,13 @@ data access
 3- Prohibition of data access to third parties unless required by local laws: 
 
 4- Minimizing errors: (may be)
+
+Item 2 - Board:
+**Board Members for iLock**
+
+1. **Steve Wozniak ( Apple  Co-founder):** Mastermind and the genius behind Apple's early days. 
+2. **Marc Benioff, CEO and co-founder of Salesforce:**  has been a pioneering force in cloud computing since establishing the company in 1999. With Salesforce, Benioff revolutionized the software industry by moving CRM to the cloud, making it accessible and scalable for businesses of all sizes.
+His leadership extends beyond technology, emphasizing philanthropy through the 1-1-1 model, which donates 1% of Salesforce’s equity, products, and employee hours to community initiatives. Benioff is also a vocal advocate for social issues and corporate responsibility, driving dialogue in areas such as environmental sustainability and equality.
+3. **Lex Fridman** - An MIT research scientist, Fridman is known for his work in self-driving cars, robotics, and AI. His popular podcast has expanded public engagement with AI topics.
+4. Andrew Yang:  (complete the summary) 
+5.
