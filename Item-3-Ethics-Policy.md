@@ -26,12 +26,12 @@ We are committed to not only sourcing quality materials but also doing so sustai
 
 1. **Steve Wozniak ( Apple  Co-founder):** 
 The mastermind and genius behind Apple's early days. Wozniak left Berkeley to build his microcomputer and later co-founded Apple with his friend Steve Jobs. Wozniak's talent in design and engineering products that value user experience aligns well with our company vision at iLock.
+
 2. **Marc Benioff, CEO and co-founder of Salesforce:**  
+Benioff has been a pioneer in cloud computing since establishing his company Salesforce. He revolutionized CRM software technology and made it widely accessible and scalable and helped so many businesses grow. Marc Benioff's exceptional experience in scalability along with cloud computing as well as his commitment to sustainability, corporate social responsibility, and dedication to community values makes him an ideal fit for iLock's vision, culture, and core values. iLock will benefit from having expertise from Benioff's cloud-based skillset to further scale iLock's system.
 
-Benioff's being a pioneer in 
+**3. Sam Altman:**
+As the CEO of virtually the most well-known AI technology company in the world, Sam can bring extensive experience and expertise to help refine iLock's AI technical, strategic, and ethical infrastructure. Sam's visionary leadership can help boost our company's reputation as well as navigate important and complex AI data management and monitoring systems, as well as with the implementation of ethical safeguards given his OpenAI experience. 
 
-has been a pioneering force in cloud computing since establishing the company in 1999. With Salesforce, Benioff revolutionized the software industry by moving CRM to the cloud, making it accessible and scalable for businesses of all sizes.
-His leadership extends beyond technology, emphasizing philanthropy through the 1-1-1 model, which donates 1% of Salesforce’s equity, products, and employee hours to community initiatives. Benioff is also a vocal advocate for social issues and corporate responsibility, driving dialogue in areas such as environmental sustainability and equality.
-3. Sam Altman:
-4. **Lex Fridman** - An MIT research scientist, Fridman is known for his work in self-driving cars, robotics, and AI. His popular podcast has expanded public engagement with AI topics.
- 
+4. **Lex Fridman:**
+Lex Fridman who was an MIT research scientist specializing in autonomous vehicles, AI, and robotics can be a great addition to iLock.His expertise and experience with AI fall in line with what we are striving to achieve at iLock. An optimized AI system is unbiased, accurate, and reliable. Fridman is also a strong advocate for AI systems to respect their ethical implications, supports in his research the importance of AI data accuracy and integrity, and nonbias. Fridman is also a host of a popular podcast. His reach to millions of listeners can help with visibility, and increase the company's public profile while also advocating for the system's technological advancements and responsible ethical safeguards.  
