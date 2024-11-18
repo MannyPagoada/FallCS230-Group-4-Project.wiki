@@ -9,7 +9,5 @@ Our motivation stems from a deep desire to make a positive change in our local c
     
 # **C. Summary**
 
-Summary in 6 words or less the company's culture
-
-- iLock Cultural Summary:
-    1. Privacy, Safety, Security, Innovation, Honesty, Reliability, Quality, Accountability, Forward-Thinking (factual)
+iLock Cultural Summary:
+    1. Privacy, Safety, Security, Innovation, Honesty, Reliability, Quality, Accountability, Forward-Thinking. 
