@@ -1,16 +1,16 @@
 **### A. Core Items.**
 
-**1- Improving AI Fairness and consistency: **
+**1- Improving AI Fairness and consistency:**
 Ensuring AI training models are trained on different skin tones, racial backgrounds, and age brackets, using various testing conditions and weather patterns. We are training the model on the way different people dress and be able to understand different languages and accents and adapt to diverse user needs across cultural and behavioral differences.
 
 **2- Prioritizing privacy from the ground up:**
 At iLock, privacy is of the utmost importance. We prioritize stakeholder privacy by being upfront and transparent every step of the way. iLock collection and processing of data will all be continuously audited and encrypted. There will be a hybrid approach to data monitoring where biometric data will be processed locally on the vehicle onboard system while the AI cloud-based system will process the data reliably and securely. This will be achieved by sending sensor and imagery data that is minimized, personal identifiers will be anonymized and then deleted immediately if deemed unnecessary. 
 
-**3- Committing to data collection minimization: **
+**3- Committing to data collection minimization:**
 Through a double-sided AI neural engine which will detect and determine what data to be processed locally and what data to send to the cloud for further processing to save resources, increase security, prioritize privacy, and minimize data collection. 
 
-**4- User control over data: **
-iLock guarantees to all its consumers the increased transparency and control when it comes to user’s personal data. All data collected will be consent based and well-communicated in a clear easy to read dashboard on the phone app as well as the vehicle onboard system when it is safe to do so. Users will have more control over which data they would like to send to the cloud and which data monitoring to turn off/on upon demand. They will also be offered the ability to opt in and out anytime as well as delete all the data if they wish with no strings attached. 
+**4- User control over data:**
+iLock guarantees to all its consumers increased transparency and control when it comes to user data. All data collected will be consent-based and well-communicated in a clear easy-to-read dashboard on the phone app as well as the vehicle onboard system when it is safe to do so. Users will have more control over which data they would like to send to the cloud and which data monitoring to turn off/on upon demand. They will also be offered the ability to opt in and out anytime as well as delete all the data if they wish with no strings attached. 
 
 **3- Prohibition of data access: **
 iLock will not provide any third party with user data access unless required by applicable laws. This is to protect the user's data because we believe that the user has the right to own the data and it's not right for anyone but the user to release the data. 
