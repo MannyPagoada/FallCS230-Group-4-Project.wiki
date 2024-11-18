@@ -51,7 +51,7 @@ Example 2: To revolutionize the automotive security industry by innovating the n
 # **Item 1- C: Strategy with Ethical Impacts And Ethical Safeguards**
 ### C.1: OKRs:
 
-**C.1.1: **
+### C.1.1:
 
 Objective: The iLock smart car alarm system will achieve seamless and highly secure operation of the AI-based car theft prevention system while ensuring ease of use for the car owner.
 Key Result: Ensuring 99.5% uptime in theft detection operations through AI monitoring and machine learning improvements.
