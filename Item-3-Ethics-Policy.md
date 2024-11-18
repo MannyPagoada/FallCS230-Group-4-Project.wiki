@@ -1,4 +1,4 @@
-###A. Core Items.
+### A. Core Items.
 
 **1- Improving AI Fairness and consistency:**
 Ensuring AI training models are trained on different skin tones, racial backgrounds, and age brackets, using various testing conditions and weather patterns. We are training the model on the way different people dress and be able to understand different languages and accents and adapt to diverse user needs across cultural and behavioral differences.
@@ -22,7 +22,7 @@ iLock system is designed to last for a long time. We will ensure that all our ma
 We are committed to not only sourcing quality materials but also doing so sustainably. We are ensuring that those who make our products are not taken advantage of and are using a holistic approach to be safe and sustainable. 
 
 
-###B. Board:
+### B. Board:
 
 1. **Steve Wozniak ( Apple  Co-founder):** 
 Mastermind and the genius behind Apple's early days. 
