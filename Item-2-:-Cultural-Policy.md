@@ -1,12 +1,7 @@
 
 # **A. Core Values** 
-Give core values of the company answering questions: How do you want to be thought of? What are the details of the core values of the company? *(write in full paragraphs not bullets)*
-    
-    1- Fairness, responsibility and accountability, trustworthiness, 
-    
-    2- Building confidence, being active in the community,  providing product support pre and post sale, integrity (putting effort even when no one is looking)
-    
-    3- Building rapport with all stakeholders, transparency and a proactive spirit.
+
+iLock core values stem from the focus on the user as the core of our business. iLock is creating a company culture that revolves around user trust, fairness, responsibility, and accountability. We are committed to being a proactive leader in vehicle safety and security by actively listening to stakeholder feedback, building confidence in our product’s utmost priority to customer privacy, and dedication to providing customer support both before and after the sale. At iLock our everyday driver is striving to do the right thing even when no one is watching. This stems from our belief that integrity is fundamental to how we operate and that will eventually branch out to how we deal with our employees, our customers, our business partners, local communities and governments, and other stakeholders. We believe that nurturing a strong sense of community, integrity, and open and transparent communication makes a long-lasting impact while also improving the lives of our users and our communities. 
     
 # **B. Motivation** 
 Give an understanding of the desired company culture by answering: What do you love? What do you fear? *(write in full paragraphs not bullets)*
