@@ -22,14 +22,14 @@ iLock will not only source quality materials and implement strictly safe product
 
 ### B. Board
 
-**1. Steve Wozniak (Apple  Co-founder): **
+**1. Steve Wozniak (Apple  Co-founder):**
 The mastermind and genius behind Apple's early days. Wozniak left Berkeley to build his microcomputer and later co-founded Apple with his friend Steve Jobs. Wozniak's talent in design and engineering products that value user experience aligns well with our company vision at iLock.
 
 **2. Marc Benioff, CEO and co-founder of Salesforce:**
 Benioff has been a pioneer in cloud computing since establishing his company, Salesforce. He revolutionized CRM software technology, made it widely accessible and scalable, and helped so many businesses grow. Marc Benioff's exceptional experience in scalability along with cloud computing, as well as his commitment to sustainability, corporate social responsibility, and dedication to community values, makes him an ideal fit for iLock's vision, culture, and core values. iLock will benefit from the expertise gained from Benioff's cloud-based skillset to scale iLock's system further.
 
 **3. Sam Altman:**
-As the CEO of virtually the most well-known AI technology company in the world, Sam can bring extensive experience and expertise to help refine iLock's AI technical, strategic, and ethical infrastructure. Sam's AI vision, progress and accomplishment can help boost our company's reputation, navigate important AI data management and monitoring systems, and strategically implement ethical safeguards, given his OpenAI experience.
+As the CEO of virtually the most well-known AI technology company in the world, Sam can bring extensive experience and expertise to help refine iLock's AI technical, strategic, and ethical infrastructure. Sam's AI vision, progress, and accomplishment can help boost our company's reputation, navigate important AI data management and monitoring systems, and strategically implement ethical safeguards, given his OpenAI experience.
 
 **4. Lex Fridman:**
-Lex Fridman was an MIT research scientist who specializes in autonomous vehicles and robotics. Fridman can be a great addition to iLock due to his expertise and experience with AI which fall in line with what we are striving to achieve. An optimized AI system that is unbiased, accurate, and reliable. Fridman is also a strong advocate for AI systems to respect their ethical implications and supports in his research the importance of AI data accuracy, integrity, and being bias-free. Fridman is also a host of a popular podcast. His reach can help with visibility while also advocating for the system's technological advancements and responsible, ethical safeguards. 
+Lex Fridman was an MIT research scientist, who is specialized in autonomous vehicles and robotics. Fridman can be a great addition to iLock due to his expertise and experience with AI which fall in line with what we are striving to achieve. An optimized AI system that is unbiased, accurate, and reliable. Fridman is also a strong advocate for AI systems to respect their ethical implications and supports in his research the importance of AI data accuracy, integrity, and being bias-free. Fridman is also a host of a popular podcast. His reach can help with visibility while also advocating for the system's technological advancements and responsible, ethical safeguards. 
