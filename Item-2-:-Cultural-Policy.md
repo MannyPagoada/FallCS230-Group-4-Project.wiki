@@ -10,12 +10,12 @@ Our motivation stems from a deep desire to make a positive change in our local c
     
 # **C. Summary**
 
-1- Privacy.
-2- Integrity.
-3- Open and Transparent Communication.
-4- Trustworthiness from the start.
-5- Accountability if things do go according to plan.
-6- Honesty at the forefront of our procedures.
-7- Reliability in our system.
-8- Quality product and support.
-9- Forward-Thinking and Innovation.
+* 1- Privacy.
+* 2- Integrity.
+* 3- Open and Transparent Communication.
+* 4- Trustworthiness from the start.
+* 5- Accountability if things do go according to plan.
+* 6- Honesty at the forefront of our procedures.
+* 7- Reliability in our system.
+* 8- Quality product and support.
+* 9- Forward-Thinking and Innovation.
