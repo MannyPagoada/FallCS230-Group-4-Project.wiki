@@ -83,21 +83,14 @@ Analysis of Ethical Impact Risk:
 
 •	Local Vehicle Repair Shops: Having a high uptime monitoring, detection, and efficient functioning system, local repair shops risk financial instability. This would result in less demand for repair shops services, directly hurting their bottom line which could potentially drive them out of business or force them to diversify their business model entirely. There is also some privacy risk for local repair shops from the constant monitoring and detection of the system during repair visits. These shops risk that their trade secrets or repair history be shared with third parties or with others especially if a data breach were to happen. Furthermore, the adoption of such systems can somewhat result in a conflict of interest. On the one hand, adopting this AI high uptime monitoring and detection is good for crime reduction in the area and brings a much-needed sense of security, it also affects their bottom line embodied in the potential decrease of repair shop visits. If these shops appear not to support this system, they could risk being seen as prioritizing their profit over public safety and security. This ethical tension will be evaluated in the next section to try to figure out ways to mitigate or minimize such impacts.
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40"><div align="center" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
-Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk
--- | -- | -- | --
-Users | Low | High | High
-Company | Mid | High | High
-Vehicle Manufacturers | Mid | Mid | Mid
-Insurance Companies | Low | Mid | Mid
-Law Enforcement | Low | Low | Mid
-Local Community | None | Low | Mid
-Window Glass Repairs | Mid | Low | Mid
-
-</div></html>
+Stakeholder Financial Risk Privacy Risk ConflicEng Interest Risk
+Users Low High High
+Company Mid High High
+Vehicle Manufacturers Mid Mid Mid
+Insurance Companies Low Mid Mid
+Law Enforcement Low Low Mid
+Local Community None Low Mid
+Window Glass Repairs Mid Low Mid
 
 The above table highlights the possible ethical risks discussed above faced by key stakeholders of the iLock’s high uptime detection system. This analysis stresses the need for proactive measures from iLock to mitigate these impacts and risks some of which include establishing higher ethical standards, building transparency, engagement and trust with each stakeholder, and reducing harm to everyone involved. The next section will explore this in even greater detail and will establish in place concrete ethical safeguards.
 
