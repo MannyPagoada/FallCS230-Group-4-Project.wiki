@@ -28,7 +28,7 @@ The mastermind and genius behind Apple's early days. Wozniak left Berkeley to bu
 **2. Marc Benioff, CEO and co-founder of Salesforce:**
 Benioff has been a pioneer in cloud computing since establishing his company, Salesforce. He revolutionized CRM software technology, made it widely accessible and scalable, and helped so many businesses grow. Marc Benioff's exceptional experience in scalability along with cloud computing, as well as his commitment to sustainability, corporate social responsibility, and dedication to community values, makes him an ideal fit for iLock's vision, culture, and core values. iLock will benefit from the expertise gained from Benioff's cloud-based skillset to scale iLock's system further.
 
-**3. Sam Altman:**
+**3. Sam Altman, CEO of OpenAI:**
 As the CEO of virtually the most well-known AI technology company in the world, Sam can bring extensive experience and expertise to help refine iLock's AI technical, strategic, and ethical infrastructure. Sam's AI vision, progress, and accomplishment can help boost our company's reputation, navigate important AI data management and monitoring systems, and strategically implement ethical safeguards, given his OpenAI experience.
 
 **4. Lex Fridman:**
