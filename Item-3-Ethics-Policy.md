@@ -1,37 +1,31 @@
-1- Fair and consistent treatment of all stakeholder data: 
+**### A. Core Items.**
 
-Ensuring AI training models are trained on different skin tones, racial backgrounds, and age brackets, using various testing conditions and weather patterns. We also need to train on the way different people dress (headwear), be able to understand(speak) different languages (accents) and gait behavior. 
+**1- Improving AI Fairness and consistency: **
+Ensuring AI training models are trained on different skin tones, racial backgrounds, and age brackets, using various testing conditions and weather patterns. We are training the model on the way different people dress and be able to understand different languages and accents and adapt to diverse user needs across cultural and behavioral differences.
 
-2- Prioritizing privacy principles :
+**2- Prioritizing privacy from the ground up:**
+At iLock, privacy is of the utmost importance. We prioritize stakeholder privacy by being upfront and transparent every step of the way. iLock collection and processing of data will all be continuously audited and encrypted. There will be a hybrid approach to data monitoring where biometric data will be processed locally on the vehicle onboard system while the AI cloud-based system will process the data reliably and securely. This will be achieved by sending sensor and imagery data that is minimized, personal identifiers will be anonymized and then deleted immediately if deemed unnecessary. 
 
-At iLock, privacy is of the utmost importance. We will prioritize stakeholder privacy by being upfront and transparent every step of the way. The consumer 
+**3- Committing to data collection minimization: **
+Through a double-sided AI neural engine which will detect and determine what data to be processed locally and what data to send to the cloud for further processing to save resources, increase security, prioritize privacy, and minimize data collection. 
 
-Biometric data will all be processed locally on the vehicle onboard system then deleted if no longer needed. Any transferable data will be encrypted when being sent to the company servers. iLock utilizes advanced encryption standards (AES-256), one of the most secure encryption methods available, to ensure that your data remains private and protected both in storage and during transmission. ( paraphrase - taken from AI)
+**4- User control over data: **
+iLock guarantees to all its consumers the increased transparency and control when it comes to user’s personal data. All data collected will be consent based and well-communicated in a clear easy to read dashboard on the phone app as well as the vehicle onboard system when it is safe to do so. Users will have more control over which data they would like to send to the cloud and which data monitoring to turn off/on upon demand. They will also be offered the ability to opt in and out anytime as well as delete all the data if they wish with no strings attached. 
 
- Data collection minimization: Through a double-sided AI neural engine to detect and determine what data to be processed locally and what data to send to the cloud for further processing to save resources, increase security, prioritize privacy, and minimize data collection. 
+**3- Prohibition of data access: **
+iLock will not provide any third party with user data access unless required by applicable laws. This is to protect the user's data because we believe that the user has the right to own the data and it's not right for anyone but the user to release the data. 
+ 
+**4- Built to last: **
+iLock system is designed to last for a long time. We will ensure that all our materials are properly sourced with quality in mind and communicate that to all our partners and stakeholders.
 
-User control over data : iLock guarantees to all our consumers the ability to delete their personal data being collected upon request. 
+**5- Sustainability and Safety:**
+We are committed to not only sourcing quality materials but also doing so sustainably. We are ensuring that those who make our products are not taken advantage of and are using a holistic approach to be safe and sustainable. 
 
-Consent based data collection to allow customers 
 
-opt out option:
+**### B. Board:**
 
-customizable data retention
-
-data deletion option 
-
-data portability
-
-data access 
-
-3- Prohibition of data access to third parties unless required by local laws: 
-
-4- Minimizing errors: (may be)
-
-Item 2 - Board:
-**Board Members for iLock**
-
-1. **Steve Wozniak ( Apple  Co-founder):** Mastermind and the genius behind Apple's early days. 
+1. **Steve Wozniak ( Apple  Co-founder):** 
+Mastermind and the genius behind Apple's early days. 
 2. **Marc Benioff, CEO and co-founder of Salesforce:**  has been a pioneering force in cloud computing since establishing the company in 1999. With Salesforce, Benioff revolutionized the software industry by moving CRM to the cloud, making it accessible and scalable for businesses of all sizes.
 His leadership extends beyond technology, emphasizing philanthropy through the 1-1-1 model, which donates 1% of Salesforce’s equity, products, and employee hours to community initiatives. Benioff is also a vocal advocate for social issues and corporate responsibility, driving dialogue in areas such as environmental sustainability and equality.
 3. **Lex Fridman** - An MIT research scientist, Fridman is known for his work in self-driving cars, robotics, and AI. His popular podcast has expanded public engagement with AI topics.
