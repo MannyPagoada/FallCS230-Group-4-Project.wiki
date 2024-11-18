@@ -84,16 +84,159 @@ Analysis of Ethical Impact Risk:
 •	Local Vehicle Repair Shops: Having a high uptime monitoring, detection, and efficient functioning system, local repair shops risk financial instability. This would result in less demand for repair shops services, directly hurting their bottom line which could potentially drive them out of business or force them to diversify their business model entirely. There is also some privacy risk for local repair shops from the constant monitoring and detection of the system during repair visits. These shops risk that their trade secrets or repair history be shared with third parties or with others especially if a data breach were to happen. Furthermore, the adoption of such systems can somewhat result in a conflict of interest. On the one hand, adopting this AI high uptime monitoring and detection is good for crime reduction in the area and brings a much-needed sense of security, it also affects their bottom line embodied in the potential decrease of repair shop visits. If these shops appear not to support this system, they could risk being seen as prioritizing their profit over public safety and security. This ethical tension will be evaluated in the next section to try to figure out ways to mitigate or minimize such impacts.
 
 
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40"><head></head><head><style class="WebKit-mso-list-quirks-style">
+<!--
+/* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-unhide:no;
+	mso-style-qformat:yes;
+	mso-style-parent:"";
+	margin:0in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:Arial;
+	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{mso-style-priority:35;
+	mso-style-qformat:yes;
+	mso-style-next:Normal;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:9.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:Arial;
+	mso-bidi-theme-font:minor-bidi;
+	color:#44546A;
+	mso-themecolor:text2;
+	mso-font-kerning:1.0pt;
+	mso-ligatures:standardcontextual;
+	font-style:italic;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	mso-default-props:yes;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-fareast-font-family:Calibri;
+	mso-fareast-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:Arial;
+	mso-bidi-theme-font:minor-bidi;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;
+	mso-header-margin:.5in;
+	mso-footer-margin:.5in;
+	mso-paper-source:0;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:1113400246;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-822421530 67698689 67698691 67698693 67698689 67698691 67698693 67698689 67698691 67698693;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:"Courier New";}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Wingdings;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:"Courier New";}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Wingdings;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:"Courier New";}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Wingdings;}
 
-Stakeholder	Financial Risk	Privacy Risk	Conflict of Interest Risk
-Users	Low	High	High
-Company (iLock)	Mid	High	High
-Vehicle Manufacturers	Mid	Mid	Mid
-Insurance Companies	Low	Mid	Mid
-Law Enforcement	Low	Low	Mid
-Local Community	None	Low	Mid
-Window Glass Repairs	Mid	Low	Mid
+-->
+</style></head><p class="MsoCaption" align="center" style="margin-left:.5in;text-align:center;
+text-indent:-.25in;page-break-after:avoid;mso-list:l0 level1 lfo1"><!--[if !supportLists]--><span style="font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
+Symbol;font-style:normal;mso-bidi-font-style:italic"><span style="mso-list:
+Ignore">·<span style="font:7.0pt &quot;Times New Roman&quot;">      <span class="Apple-converted-space"> </span></span></span></span><!--[endif]--><span dir="LTR"></span><span>Expected Ethical Impact Risk Table</span><o:p></o:p></p><div align="center" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
+Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk
+-- | -- | -- | --
+Users | Low | High | High
+Company | Mid | High | High
+Vehicle Manufacturers | Mid | Mid | Mid
+Insurance Companies | Low | Mid | Mid
+Law Enforcement | Low | Low | Mid
+Local Community | None | Low | Mid
+Window Glass Repairs | Mid | Low | Mid
 
+</div></html>
 
 The above table highlights the possible ethical risks discussed above faced by key stakeholders of the iLock’s high uptime detection system. This analysis stresses the need for proactive measures from iLock to mitigate these impacts and risks some of which include establishing higher ethical standards, building transparency, engagement and trust with each stakeholder, and reducing harm to everyone involved. The next section will explore this in even greater detail and will establish in place concrete ethical safeguards.
 
