@@ -8,40 +8,34 @@ iLock Technologies Inc.
 
 # **Item 1-B Long-Term Vision Statement**
 
-1- **Goals: what are the goals?**
+### B.1 Goals: 
 
 At iLock Technologies we are set to prevent and/or reduce vehicle theft in our communities and reduce the stress and trauma that is often associated with car thefts and break-ins. By addressing the ever-growing frustration with car thefts and break-ins and their traumatic side effects on victims and their communities, we can make our communities a little bit safer. We are also set to combat the rising insurance rates due to theft while also deterring non-confrontational crimes associated with vehicle theft to help reduce the domino effect that could result from subsequent crimes and/or illegal activities often facilitated using victims' vehicles.
 
 Additionally, by making the user's vehicle a little bit more secure and bringing the vehicle smart control system closer to the user's fingertips we are aiming to bring back the sense of safety and security to our residential areas and protect home values from dropping as well as bringing back the sense of safety, security and economic thrive to our commercial areas and protect visitors, tourists and everyday shoppers from unwarranted, unwelcome and unexpected suffering and distress. 
 
-**2- Idea Origination: where did your idea come from ( a class, a job, a need)?**
+### B.2 Idea Origination:
 
-The idea of iLock originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. Our team’s interest in cars and concern for the community in which we live drives us even further to curb the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values, and reduced tourism and tax revenue.
+The idea of iLock originated from the pressing personal and societal need to fight against the phenomenon known locally as “Bipping," which refers to the theft of vehicles and break-ins in the San Francisco Bay Area. Our team’s interest in cars and concern for the community in which we live drives us even further to curb the cascading impacts that car theft can have on increasing car insurance premiums, declining residential property values and reduced tourism and tax revenue.
 
-**3- Purpose/Values/Mission: what is the purpose, values, and mission?**
+### B.3 Purpose/Values/Mission:
 
-Mission Statement: What do we do? Why do we exist?
+**Purpose and company vision: **
+
+Our company prioritizes customer safety and privacy while reducing crime and making our local communities a better place one car alarm system at a time.
+
+**Mission Statement:**
 
 To redefine vehicle security by combining dependable hardware and software solutions with unrelenting integrity.
 
-Values: 
+**Purpose: **
 
-Our company values prioritize customer safety and privacy while reducing crime and making the community a better place one car alarm system at a time.
-
-Values: Privacy, Safety, Security, Innovation, Honesty, Reliability, Quality, Accountability, Forward-Thinking (factual). 
-
-Purpose : 
-
-Example 1: Leading the way in automotive security by developing the next breakthrough in car alarms.
-
-Example 2: To revolutionize the automotive security industry by innovating the next generation of car alarms. 
-
+To revolutionize the automotive security industry by developing the next breakthrough in car alarms.
 
 
 **4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?**
 
 1- What values do our company provide and how does it differentiate from other existing or new car alarm systems?
-
 
 2- How can we gain trust and maintain customer base loyalty as a startup company (privacy, honesty, reputation, social media marketing, etc..)
 
