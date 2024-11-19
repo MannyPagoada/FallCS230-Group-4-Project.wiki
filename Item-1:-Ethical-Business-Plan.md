@@ -20,7 +20,7 @@ The idea of iLock originated from the pressing personal and societal need to fig
 
 ### B.3 Purpose/Values/Mission:
 
-**Purpose and company vision: **
+**Purpose and company vision:**
 
 Our company prioritizes customer safety and privacy while reducing crime and making our local communities a better place one car alarm system at a time.
 
@@ -28,12 +28,13 @@ Our company prioritizes customer safety and privacy while reducing crime and mak
 
 To redefine vehicle security by combining dependable hardware and software solutions with unrelenting integrity.
 
-**Purpose: **
+**Purpose:**
 
 To revolutionize the automotive security industry by developing the next breakthrough in car alarms.
 
 
-**4- Key Questions: List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?**
+### B.4 Key Questions: 
+(To be deleted) List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
 
 1- What values do our company provide and how does it differentiate from other existing or new car alarm systems?
 
