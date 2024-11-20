@@ -60,6 +60,16 @@ Maintaining high uptime for our system comes with its downsides. A 99.5% uptime 
 
 **C.1.3:**
 
+Objective:
+Increase brand awareness and market penetration by actively involving stakeholders in the fight against auto theft.
+
+Key Result:
+The primary goal is a 20% decrease in auto theft in areas where iLock is used. This will be carried out by:
+
+1. Collaborating with insurance providers to provide iLock users with savings.
+2. Partnering with regional administrations to advertise the product and include iLock into public safety campaigns.
+3. Examining theft incident data to show the system's efficacy and make ongoing improvements.
+
 ### C.2: Metrics: 
 
 **C.2.1:**
@@ -74,6 +84,10 @@ Maintaining high uptime for our system comes with its downsides. A 99.5% uptime 
 To measure and maintain a 99.5% uptime in theft detection, iLock will continuously monitor system performance through automated performance logs, especially in high crime areas, establishing feedback and audit reports and swiftly resolving any downtime aiming for an average of less than one hour. iLock will also establish a feedback loop by encouraging customers to flag, issue tickets or give feedback for false positives or missed alerts, which will then be used to regularly audit and continue to improve our machine learning model. iLock will also perform periodic bias audits to prioritize demographical diversity and ensure fairness in the AI training model. Additionally, iLock will be using edge computing farmwork in implementing its system, which will move data processing and storage closer to the onboard vehicle system and that is to improve response time, reduce bandwidth usage, provide quick real-time insights, enhance security, and improve user experience. Consequently, this will reduce cloud reliance by about 20% therefore increasing energy efficiency and minimizing cloud reliance. To measure customer satisfaction from this high uptime detection system, iLock will send out and encourage periodic user feedback surveys and target a satisfaction rate of 85% or higher. System effectiveness will also be measured by tracking insurance claims reduction in a particular area aiming for 20% in the first two quarters after system adoption. 
 
 **C.2.3:**
+● Using police information and consumer feedback, track changes in car theft rates before and after iLock was implemented.
+● Evaluate user adoption rates by collaborating with local governments and insurance companies.
+● Compile information on the recovery rates of stolen cars that have iLock installed.
+
 
 ### C.3 Ethical Impacts and Issues.
 
@@ -139,6 +153,27 @@ The above table highlights the possible ethical risks discussed above faced by k
 
 **C.3.3:**
 
+Key Ethical Concerns:
+1.	Privacy Risks: Sensitive information that iLock gathers, like car location and usage trends, could be compromised or misused. Unauthorized access to this data, for instance, can lead to stalking or the disclosure of common places.
+2.	Conflicts of Interest: Stakeholders such as local governments and insurance firms may abuse data for objectives other than preventing theft, such as changing policies or keeping an eye on traffic, which could be a breach of user confidence.
+3.	Violations of Rights: Overpolicing or illegal spying may result from law enforcement's poor handling of location-tracking data
+
+
+| Stakeholder         | Financial Risk  | Privacy Risk  |Conflicting Interest Risk |Violations of Rights |
+| :---                |     :---:      |          ---:  |          ---:            |       ---:          |
+| Customers           | Low            | High           | Low                      | Mid                 |
+| Insurance Companies | None           | Mid            | Mid                      | Low                 |
+| Law Enforcement     | None           | Mid            | Mid                      | Low                 |
+| Community           | None           | None           | None                     | None                |
+
+Expanded Discussion:
+
+	Privacy Risks: Users may be tracked or targeted if vehicle tracking data is compromised. To reduce these hazards, openness and strong protections are essential.
+
+	Conflicting Interests: In order to modify premiums, insurance companies may insist on invasive data collecting, which raises moral questions regarding consent and justice.
+
+	Law Enforcement Risks: Inappropriate use of tracking data may result in unjustified surveillance, undermining public confidence.
+
 
 ### C.4: Ethical Safeguards.
 
@@ -161,3 +196,10 @@ iLock can also decrease data collection and minimize false alarms while also mai
 Through these measures, iLock will ensure its proactiveness and transparency with its user base and different stakeholders while balancing high uptime performance with minimal ethical impact. 
 
 **C.4.3:**
+
+To combat these concerns, iLock has implemented the following measures:
+1.	Data Encryption: All acquired data is encrypted using industry standards such as AES-256, assuring security throughout storage and transport.
+2.	User Consent and Control: Users are given clear, extensive privacy regulations as well as control over their data-sharing preferences. Location tracking is deactivated by default.
+3.	Data collection is kept to a minimum, collecting only the information required for theft prevention and recovery. Complete tracking of user movements is avoided.
+4.	Independent oversight: Third-party privacy groups conduct regular audits to ensure compliance with data protection rules such as GDPR.
+5.	Continuous Monitoring: Privacy measures are examined and updated on a regular basis, using user feedback to address developing issues.
