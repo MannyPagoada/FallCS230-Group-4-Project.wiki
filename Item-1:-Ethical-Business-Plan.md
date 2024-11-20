@@ -84,9 +84,12 @@ The primary goal is a 20% decrease in auto theft in areas where iLock is used. T
 To measure and maintain a 99.5% uptime in theft detection, iLock will continuously monitor system performance through automated performance logs, especially in high crime areas, establishing feedback and audit reports and swiftly resolving any downtime aiming for an average of less than one hour. iLock will also establish a feedback loop by encouraging customers to flag, issue tickets or give feedback for false positives or missed alerts, which will then be used to regularly audit and continue to improve our machine learning model. iLock will also perform periodic bias audits to prioritize demographical diversity and ensure fairness in the AI training model. Additionally, iLock will be using edge computing farmwork in implementing its system, which will move data processing and storage closer to the onboard vehicle system and that is to improve response time, reduce bandwidth usage, provide quick real-time insights, enhance security, and improve user experience. Consequently, this will reduce cloud reliance by about 20% therefore increasing energy efficiency and minimizing cloud reliance. To measure customer satisfaction from this high uptime detection system, iLock will send out and encourage periodic user feedback surveys and target a satisfaction rate of 85% or higher. System effectiveness will also be measured by tracking insurance claims reduction in a particular area aiming for 20% in the first two quarters after system adoption. 
 
 **C.2.3:**
-● Using police information and consumer feedback, track changes in car theft rates before and after iLock was implemented.
-● Evaluate user adoption rates by collaborating with local governments and insurance companies.
-● Compile information on the recovery rates of stolen cars that have iLock installed.
+
+	Using police information and consumer feedback, track changes in car theft rates before and after iLock was implemented.
+
+	Evaluate user adoption rates by collaborating with local governments and insurance companies.
+
+	Compile information on the recovery rates of stolen cars that have iLock installed.
 
 
 ### C.3 Ethical Impacts and Issues.
