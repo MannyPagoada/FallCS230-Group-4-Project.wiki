@@ -200,9 +200,14 @@ Through these measures, iLock will ensure its proactiveness and transparency wit
 
 **C.4.3:**
 
-To combat these concerns, iLock has implemented the following measures:
-1.	Data Encryption: All acquired data is encrypted using industry standards such as AES-256, assuring security throughout storage and transport.
-2.	User Consent and Control: Users are given clear, extensive privacy regulations as well as control over their data-sharing preferences. Location tracking is deactivated by default.
-3.	Data collection is kept to a minimum, collecting only the information required for theft prevention and recovery. Complete tracking of user movements is avoided.
-4.	Independent oversight: Third-party privacy groups conduct regular audits to ensure compliance with data protection rules such as GDPR.
-5.	Continuous Monitoring: Privacy measures are examined and updated on a regular basis, using user feedback to address developing issues.
+To combat the ethical impact concerns of decreasing auto theft and increasing market penetration and boosting brand awareness, iLock has implemented the following measures:
+
+	Data Encryption: All acquired data is encrypted using industry standards such as AES-256, assuring security throughout storage and transport.
+
+	User Consent and Control: Users are given clear, extensive privacy regulations as well as control over their data-sharing preferences. Location tracking is deactivated by default.
+
+	Data collection is kept to a minimum, collecting only the information required for theft prevention and recovery. Complete tracking of user movements is avoided.
+
+	Independent oversight: Third-party privacy groups conduct regular audits to ensure compliance with data protection rules such as GDPR.
+
+	Continuous Monitoring: Privacy measures are examined and updated on a regular basis, using user feedback to address developing issues.
