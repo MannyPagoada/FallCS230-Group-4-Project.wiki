@@ -22,7 +22,7 @@ The idea of iLock originated from the pressing personal and societal need to fig
 
 ### B.3 Purpose/Values/Mission:
 
-**Purpose and company vision:**
+**Company Vision:**
 
 Our company prioritizes customer safety and privacy while reducing crime and making our local communities a better place one car alarm system at a time.
 
