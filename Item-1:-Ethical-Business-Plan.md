@@ -39,9 +39,9 @@ To revolutionize the automotive security industry by developing the next breakth
 
 1- What values do our company provide and how does it differentiate from other existing or new car alarm systems?
 
-2- How can we gain trust and maintain customer base loyalty as a startup company (privacy, honesty, reputation, social media marketing, etc..)
+2- How can we gain trust and maintain customer base loyalty as a startup company (privacy, honesty, reputation, social media marketing, etc..)?
 
-3- How can we enhance our product and make the anti-theft system available for other markets and industries? (continuous product support, updates, backup plans, subscription model, etc..)
+3- How can we enhance our product and make the anti-theft system available for other markets and industries? (continuous product support, updates, backup plans, subscription model, etc..)?
 
 
 # **Item 1- C: Strategy with Ethical Impacts And Ethical Safeguards**
