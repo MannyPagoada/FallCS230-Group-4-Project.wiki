@@ -105,7 +105,7 @@ This section will explore the potential ethical impact of iLock on its stakehold
 | Company             | high           | high          | low                      |
 | Local Government    | none           | mid           | low                      |
 | Car Manufacturers   | high           | high          | high                     |
-| Community.          | none           | high          | mid.                     |
+| Community           | none           | high          | mid.                     |
 
 **Analysis of Ethical Impact Risk:**
 
